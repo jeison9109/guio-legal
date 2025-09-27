@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A modern and professional law office interior, conveying trust and authority.",
+      "imageUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYXclMjBvZmZpY2V8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law office"
+    },
+    {
+      "id": "service-insolvency",
+      "description": "Financial documents and a calculator, representing financial planning and insolvency services.",
+      "imageUrl": "https://images.unsplash.com/photo-1627155596311-c90f02e25402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaW5hbmNpYWwlMjBkb2N1bWVudHN8ZW58MHx8fHwxNzU4OTUzNjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial documents"
+    },
+    {
+      "id": "service-labor",
+      "description": "People shaking hands over a contract, symbolizing labor agreements.",
+      "imageUrl": "https://images.unsplash.com/photo-1653378972269-aae6d81e2c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbXBsb3ltZW50JTIwY29udHJhY3R8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "employment contract"
+    },
+    {
+      "id": "service-pension",
+      "description": "An older couple enjoying retirement, representing pension security.",
+      "imageUrl": "https://images.unsplash.com/photo-1758686254415-9348b5b5df01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXRpcmVtZW50JTIwcGxhbm5pbmd8ZW58MHx8fHwxNzU4OTc4NDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retirement planning"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A team of lawyers collaborating in a meeting room.",
+      "imageUrl": "https://images.unsplash.com/photo-1630331515839-dcf1de4e8d4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXclMjB0ZWFtfGVufDB8fHx8MTc1ODk5MDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law team"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "A gavel and law books on a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXclMjBib29rc3xlbnwwfHx8fDE3NTg5OTA3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law books"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "A person signing a legal document.",
+      "imageUrl": "https://images.unsplash.com/photo-1681505531034-8d67054e07f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaWduaW5nJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzU4ODk1NjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "signing document"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "Scales of justice in a courtroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2FsZXMlMjBqdXN0aWNlfGVufDB8fHx8MTc1ODk5MDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scales justice"
+    }
+  ]
 }
