@@ -19,7 +19,10 @@ import { SERVICES_PERSONAS } from '@/lib/constants';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight, Scale, Gavel, ShieldCheck } from 'lucide-react';
 import { TeamSection } from '@/components/layout/TeamSection';
-
+import {
+  mission,
+  vision,
+} from '@/lib/data';
 const featuredServices = [
   SERVICES_PERSONAS.find(s => s.title === 'Insolvencia Persona Natural'),
   SERVICES_PERSONAS.find(s => s.title === 'Derecho Laboral'),
@@ -63,10 +66,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-primary/80" />
         <div className="relative h-full flex flex-col items-center justify-center text-center p-4">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg text-primary-foreground">
-            GUIO LEGAL
+            Defensa Firme, Soluciones Claras
           </h1>
           <p className="mt-4 text-lg md:text-2xl max-w-3xl font-light drop-shadow-md">
-            Porque tu derecho es nuestra causa.
+            En GUIO LEGAL, convertimos tus problemas legales en soluciones. Asesoría experta para personas y empresas en toda Colombia.
           </p>
           <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90 animate-pulse">
             <Link href="/contacto">
@@ -85,13 +88,13 @@ export default function Home() {
             <div>
               <h3 className="font-headline text-2xl font-semibold mb-2">Nuestra Misión</h3>
               <p className="text-muted-foreground">
-                Ser aliados legales de confianza, dedicados a la defensa de los derechos y el patrimonio de nuestros clientes con estrategias innovadoras y un compromiso inquebrantable.
+                {mission}
               </p>
             </div>
             <div>
               <h3 className="font-headline text-2xl font-semibold mb-2">Nuestra Visión</h3>
               <p className="text-muted-foreground">
-                Consolidarnos como una firma líder en Colombia, reconocida por nuestra excelencia, ética y por generar resultados que transforman positivamente la vida de las personas y el futuro de las empresas.
+                {vision}
               </p>
             </div>
           </div>
@@ -122,7 +125,7 @@ export default function Home() {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <Button asChild variant="link" className="text-primary">
-                    <Link href="/servicios">
+                    <Link href={service.href}>
                       Conocer más <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>

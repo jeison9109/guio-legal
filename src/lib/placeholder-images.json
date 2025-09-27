@@ -2,81 +2,81 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A modern and professional law office interior, conveying trust and authority.",
-      "imageUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYXclMjBvZmZpY2V8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "law office"
+      "description": "Professional law office background",
+      "imageUrl": "/images/hero/hero-background.jpg",
+      "imageHint": "A professional law office with scales of justice"
     },
     {
       "id": "service-insolvency",
-      "description": "Financial documents and a calculator, representing financial planning and insolvency services.",
-      "imageUrl": "https://images.unsplash.com/photo-1627155596311-c90f02e25402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaW5hbmNpYWwlMjBkb2N1bWVudHN8ZW58MHx8fHwxNzU4OTUzNjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "financial documents"
+      "description": "Insolvency and bankruptcy law services",
+      "imageUrl": "/images/services/service-insolvency.jpg",
+      "imageHint": "Financial documents and legal papers related to bankruptcy"
     },
     {
       "id": "service-labor",
-      "description": "People shaking hands over a contract, symbolizing labor agreements.",
-      "imageUrl": "https://images.unsplash.com/photo-1653378972269-aae6d81e2c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbXBsb3ltZW50JTIwY29udHJhY3R8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "employment contract"
+      "description": "Labor law and employment services",
+      "imageUrl": "/images/services/service-labor.jpg",
+      "imageHint": "Professional workplace environment"
     },
     {
       "id": "service-pension",
-      "description": "An older couple enjoying retirement, representing pension security.",
-      "imageUrl": "https://images.unsplash.com/photo-1758686254415-9348b5b5df01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXRpcmVtZW50JTIwcGxhbm5pbmd8ZW58MHx8fHwxNzU4OTc4NDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "retirement planning"
+      "description": "Pension and retirement law services",
+      "imageUrl": "/images/services/service-pension.jpg",
+      "imageHint": "Retirement planning and pension documents"
     },
     {
       "id": "about-us-image",
-      "description": "A team of lawyers collaborating in a meeting room.",
-      "imageUrl": "https://images.unsplash.com/photo-1630331515839-dcf1de4e8d4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXclMjB0ZWFtfGVufDB8fHx8MTc1ODk5MDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "law team"
+      "description": "About us section image",
+      "imageUrl": "/images/about-us-image.jpg",
+      "imageHint": "Professional law office with scales of justice"
     },
     {
       "id": "blog-post-1",
-      "description": "A gavel and law books on a desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXclMjBib29rc3xlbnwwfHx8fDE3NTg5OTA3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "law books"
+      "description": "Blog post about legal updates",
+      "imageUrl": "/images/blog/blog-post-1.jpg",
+      "imageHint": "Legal documents and scales of justice"
     },
     {
       "id": "blog-post-2",
-      "description": "A person signing a legal document.",
-      "imageUrl": "https://images.unsplash.com/photo-1681505531034-8d67054e07f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaWduaW5nJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzU4ODk1NjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "signing document"
+      "description": "Blog post about contract law",
+      "imageUrl": "/images/blog/blog-post-2.jpg",
+      "imageHint": "Person signing legal documents"
     },
     {
       "id": "blog-post-3",
-      "description": "Scales of justice in a courtroom.",
-      "imageUrl": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2FsZXMlMjBqdXN0aWNlfGVufDB8fHx8MTc1ODk5MDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "scales justice"
+      "description": "Blog post about legal rights",
+      "imageUrl": "/images/blog/blog-post-3.jpg",
+      "imageHint": "Scales of justice representing legal rights"
     },
     {
       "id": "team-member-1",
-      "description": "Professional headshot of Jorge Guio.",
-      "imageUrl": "https://images.unsplash.com/photo-1658250285541-d74dbf4bddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc1ODk5MTA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "male lawyer"
+      "description": "Jorge Eliecer Guio - Senior Partner",
+      "imageUrl": "/images/team/team-member-1.jpg",
+      "imageHint": "Professional male lawyer in business attire"
     },
     {
       "id": "team-member-2",
-      "description": "Professional headshot of Diego Guio.",
-      "imageUrl": "https://images.unsplash.com/photo-1658249682543-0a25a6a7ffbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc1ODk5MTA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "male lawyer"
+      "description": "Diego Guio - Associate Partner",
+      "imageUrl": "/images/team/team-member-2.jpg",
+      "imageHint": "Professional male lawyer in business attire"
     },
     {
       "id": "team-member-3",
-      "description": "Professional headshot of a female lawyer.",
-      "imageUrl": "https://images.unsplash.com/photo-1676694047699-22a84420e566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmZW1hbGUlMjBsYXd5ZXJ8ZW58MHx8fHwxNzU4OTcxNDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "female lawyer"
+      "description": "Laura Valentina - Legal Associate",
+      "imageUrl": "/images/team/team-member-3.jpg",
+      "imageHint": "Professional female lawyer in business attire"
     },
     {
       "id": "team-slider-1",
-      "description": "Candid photo of the legal team working together.",
-      "imageUrl": "https://images.unsplash.com/photo-1711993429181-19905f9b84ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVnYWwlMjB0ZWFtfGVufDB8fHx8MTc1ODk5MTY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "legal team"
+      "description": "Legal team working together",
+      "imageUrl": "/images/team/team-slider-1.jpg",
+      "imageHint": "Professional legal team collaborating"
     },
     {
       "id": "team-slider-2",
-      "description": "The law firm's modern office space.",
-      "imageUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXclMjBvZmZpY2V8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "law office"
+      "description": "Law office environment",
+      "imageUrl": "/images/team/team-slider-2.jpg",
+      "imageHint": "Modern law office interior"
     }
   ]
 }

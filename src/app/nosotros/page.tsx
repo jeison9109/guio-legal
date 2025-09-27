@@ -2,6 +2,11 @@ import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Gem, Target, Eye, Handshake } from 'lucide-react';
+import {
+  mission,
+  vision,
+} from '@/lib/data';
+
 
 const aboutImage = PlaceHolderImages.find(p => p.id === 'about-us-image');
 
@@ -60,8 +65,8 @@ export default function NosotrosPage() {
                   src={aboutImage.imageUrl}
                   alt={aboutImage.description}
                   data-ai-hint={aboutImage.imageHint}
-                  width={600}
-                  height={400}
+                  width={400}
+                  height={200}
                   className="w-full h-auto object-cover"
                 />
               )}
@@ -72,13 +77,13 @@ export default function NosotrosPage() {
             <Card className="p-6">
               <h3 className="font-headline text-2xl font-semibold">Misión</h3>
               <p className="mt-2 text-muted-foreground">
-                Ser aliados legales de confianza, dedicados a la defensa de los derechos y el patrimonio de nuestros clientes con estrategias innovadoras y un compromiso inquebrantable.
+                {mission}
               </p>
             </Card>
             <Card className="p-6">
               <h3 className="font-headline text-2xl font-semibold">Visión</h3>
               <p className="mt-2 text-muted-foreground">
-                Consolidarnos como una firma líder en Colombia, reconocida por nuestra excelencia, ética y por generar resultados que transforman positivamente la vida de las personas y el futuro de las empresas.
+                {vision}
               </p>
             </Card>
           </div>

@@ -30,13 +30,13 @@ export const SERVICES_PERSONAS: Service[] = [
     title: 'Derecho Laboral',
     description: 'Defensa de tus derechos como trabajador: despidos, salarios, acoso.',
     icon: Gavel,
-    href: '/servicios',
+    href: '/servicios/derecho-laboral',
   },
   {
     title: 'Seguridad Social y Pensiones',
     description: 'Aseguramos el reconocimiento y pago justo de tu pensión.',
     icon: ShieldCheck,
-    href: '/servicios',
+    href: '/servicios/seguridad-social-pensiones',
   },
   {
     title: 'Sucesiones',
@@ -54,13 +54,13 @@ export const SERVICES_PERSONAS: Service[] = [
     title: 'Responsabilidad Civil y Seguros',
     description: 'Reclamaciones por daños y perjuicios y conflictos con aseguradoras.',
     icon: Briefcase,
-    href: '/servicios',
+    href: '/servicios/responsabilidad-civil-seguros',
   },
   {
     title: 'Derecho Disciplinario y Responsabilidad Fiscal',
     description: 'Defensa para servidores públicos en procesos disciplinarios.',
     icon: FileText,
-    href: '/servicios',
+    href: '/servicios/derecho-disciplinario-fiscal',
   },
    {
     title: 'Divorcio Express',
@@ -75,13 +75,13 @@ export const SERVICES_EMPRESAS: Service[] = [
     title: 'Insolvencia y Reestructuración',
     description: 'Soluciones para empresas en crisis financiera.',
     icon: Building,
-    href: '/servicios',
+    href: '/servicios/insolvencia-reestructuracion',
   },
   {
     title: 'Derecho Laboral Empresarial',
     description: 'Asesoría preventiva y defensa en conflictos laborales.',
     icon: Gavel,
-    href: '/servicios',
+    href: '/servicios/derecho-laboral-empresarial',
   },
   {
     title: 'Derecho Corporativo y Comercial',
@@ -93,19 +93,19 @@ export const SERVICES_EMPRESAS: Service[] = [
     title: 'Recaudo de Cartera Morosa',
     description: 'Gestión eficiente para el cobro de deudas.',
     icon: Banknote,
-    href: '/servicios',
+    href: '/servicios/recaudo-cartera',
   },
   {
     title: 'Derecho Administrativo Empresarial',
     description: 'Representación en licitaciones y contratos con el Estado.',
     icon: Landmark,
-    href: '/servicios',
+    href: '/servicios/derecho-administrativo',
   },
   {
     title: 'Responsabilidad Civil y Seguros Empresariales',
     description: 'Defensa y reclamaciones por daños en la operación empresarial.',
     icon: ShieldCheck,
-    href: '/servicios',
+    href: '/servicios/responsabilidad-civil-seguros-empresariales',
   },
 ];
 

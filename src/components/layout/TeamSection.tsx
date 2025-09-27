@@ -68,7 +68,7 @@ export async function TeamSection() {
           ))}
         </div>
 
-        {teamPhotos.length > 0 && (
+        {/* {teamPhotos.length > 0 && (
           <div className="mt-20">
             <Carousel
               opts={{
@@ -86,8 +86,8 @@ export async function TeamSection() {
                           src={photo.imageUrl}
                           alt={photo.description}
                           data-ai-hint={photo.imageHint}
-                          width={800}
-                          height={600}
+                          width={200}
+                          height={200}
                           className="w-full h-auto object-cover"
                         />
                       </CardContent>
@@ -99,7 +99,7 @@ export async function TeamSection() {
               <CarouselNext className="text-primary border-primary hover:bg-primary/10 -right-4 sm:-right-12" />
             </Carousel>
           </div>
-        )}
+        )} */}
       </div>
     </section>
   );
