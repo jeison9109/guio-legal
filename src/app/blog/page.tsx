@@ -63,7 +63,7 @@ export default function BlogPage() {
                     )}
                     <div className="flex flex-col justify-between md:w-2/3">
                       <CardHeader>
-                        <p className="text-sm text-primary font-semibold">{post.category}</p>
+                        <p className="text-sm text-accent font-semibold">{post.category}</p>
                         <CardTitle className="font-headline text-2xl">{post.title}</CardTitle>
                       </CardHeader>
                       <CardContent>
@@ -71,7 +71,7 @@ export default function BlogPage() {
                       </CardContent>
                       <CardFooter className="flex justify-between items-center">
                         <p className="text-xs text-muted-foreground">{post.date}</p>
-                        <Button variant="link" asChild>
+                        <Button variant="link" asChild className="text-primary">
                            <Link href="#">Leer más <ArrowRight className="ml-2 h-4 w-4" /></Link>
                         </Button>
                       </CardFooter>

@@ -4,10 +4,10 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
       <g clipPath="url(#clip0_405_2)">
-        <path d="M22.2 13.4H15.6V26.6H22.2C26.8 26.6 29 24.4 29 20C29 15.6 26.8 13.4 22.2 13.4ZM22.2 23.6H18.6V16.4H22.2C24.4 16.4 25.8 17.8 25.8 20C25.8 22.2 24.4 23.6 22.2 23.6Z" className="fill-primary" />
-        <path d="M30.6 13.4H39.6V16H33.6V18.8H38.8V21.4H33.6V24H39.8V26.6H30.6V13.4Z" className="fill-primary" />
-        <path d="M41.4 13.4H44.4L48.8 22L53.2 13.4H56.2L50.4 26.6H47.2L41.4 13.4Z" className="fill-primary" />
-        <text x="60" y="27" fontFamily="'Playfair Display', serif" fontSize="20" className="fill-foreground font-headline">
+        <text x="12" y="27" fontFamily="'Playfair Display', serif" fontSize="20" className="fill-primary font-headline font-bold">
+          GUIO
+        </text>
+        <text x="70" y="27" fontFamily="'Playfair Display', serif" fontSize="20" className="fill-foreground font-headline">
           LEGAL
         </text>
         <rect x="0" y="10" width="8" height="20" className="fill-accent" />

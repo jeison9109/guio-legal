@@ -38,7 +38,7 @@ export default function ServiciosPage() {
                       <CardDescription>{service.description}</CardDescription>
                     </CardContent>
                     <CardFooter>
-                      <Button asChild variant="secondary" className="w-full">
+                      <Button asChild variant="link" className="w-full text-primary">
                          <Link href={service.href}>
                            Más información <ArrowRight className="ml-2 h-4 w-4" />
                          </Link>
@@ -62,7 +62,7 @@ export default function ServiciosPage() {
                       <CardDescription>{service.description}</CardDescription>
                     </CardContent>
                     <CardFooter>
-                       <Button asChild variant="secondary" className="w-full">
+                       <Button asChild variant="link" className="w-full text-primary">
                          <Link href={service.href}>
                            Más información <ArrowRight className="ml-2 h-4 w-4" />
                          </Link>

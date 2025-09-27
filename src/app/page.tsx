@@ -48,7 +48,7 @@ const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
 export default function Home() {
   return (
     <div className="flex flex-col">
-      <section className="relative w-full h-[60vh] md:h-[80vh] text-white">
+      <section className="relative w-full h-[60vh] md:h-[80vh] text-primary-foreground">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
@@ -61,7 +61,7 @@ export default function Home() {
         )}
         <div className="absolute inset-0 bg-primary/80" />
         <div className="relative h-full flex flex-col items-center justify-center text-center p-4">
-          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg">
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg text-primary-foreground">
             GUIO LEGAL
           </h1>
           <p className="mt-4 text-lg md:text-2xl max-w-3xl font-light drop-shadow-md">
@@ -145,7 +145,7 @@ export default function Home() {
               {testimonials.map((testimonial, index) => (
                 <CarouselItem key={index} className="md:basis-1/2">
                   <div className="p-1 h-full">
-                    <Card className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground h-full flex flex-col">
+                    <Card className="bg-background/10 border-foreground/20 text-primary-foreground h-full flex flex-col">
                       <CardContent className="p-6 flex-grow flex flex-col justify-center items-center">
                         <p className="italic">"{testimonial.quote}"</p>
                         <p className="font-bold mt-4">{testimonial.name}</p>

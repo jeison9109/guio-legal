@@ -1,11 +1,11 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CONTACT_INFO } from '@/lib/constants';
-import { CheckCircle, ArrowRight } from 'lucide-react';
+import { CheckCircle, ArrowRight, Scale } from 'lucide-react';
 
 const serviceDetails = {
   title: 'Insolvencia Persona Natural No Comerciante',
-  subtitle: 'Ley 2445 de 2025 (Ejemplo)',
+  subtitle: 'Ley 1564 de 2012',
   description: 'Este procedimiento legal te permite reorganizar tus deudas y obtener un respiro financiero. Negocia con tus acreedores un nuevo acuerdo de pago o liquida tu patrimonio para empezar de cero, protegiendo tus bienes esenciales.',
   benefits: [
     'Suspensión de procesos ejecutivos y embargos.',
@@ -41,6 +41,7 @@ export default function InsolvenciaPage() {
     <>
       <section className="section-padding bg-primary text-primary-foreground">
         <div className="container mx-auto text-center">
+          <Scale className="h-16 w-16 mx-auto mb-4" />
           <h1 className="font-headline text-4xl md:text-5xl font-bold">{serviceDetails.title}</h1>
           <p className="mt-4 text-lg opacity-80">{serviceDetails.subtitle}</p>
         </div>
@@ -66,7 +67,7 @@ export default function InsolvenciaPage() {
               </ul>
             </div>
             <div>
-              <Card className="bg-card">
+              <Card>
                 <CardHeader>
                   <CardTitle className="font-headline text-2xl">¿Listo para empezar?</CardTitle>
                 </CardHeader>
@@ -91,17 +92,18 @@ export default function InsolvenciaPage() {
 
           <div className="mt-24">
             <h2 className="font-headline text-3xl font-semibold text-center mb-12">Pasos del Proceso</h2>
-            <div className="relative">
-              <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-border hidden md:block"></div>
-              {serviceDetails.process.map((item, index) => (
-                <div key={item.step} className="md:grid md:grid-cols-2 md:gap-8 items-center mb-8 relative">
-                  <div className={`md:text-right ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8 md:col-start-2'}`}>
-                    <h4 className="font-headline text-xl font-semibold text-primary">{item.step}</h4>
-                    <p className="text-muted-foreground mt-2">{item.description}</p>
-                  </div>
-                  <div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background hidden md:block"></div>
-                </div>
-              ))}
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                {serviceDetails.process.map((item) => (
+                    <Card key={item.step} className="text-center p-4">
+                        <CardHeader>
+                            <CardTitle className="text-accent text-4xl font-bold mb-2">{item.step.split('.')[0]}</CardTitle>
+                            <p className="font-headline text-lg">{item.step.split('.')[1].trim()}</p>
+                        </CardHeader>
+                        <CardContent>
+                            <p className="text-sm text-muted-foreground">{item.description}</p>
+                        </CardContent>
+                    </Card>
+                ))}
             </div>
           </div>
         </div>

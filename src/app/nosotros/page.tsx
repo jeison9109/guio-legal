@@ -94,7 +94,7 @@ export default function NosotrosPage() {
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((value) => (
               <div key={value.title} className="flex flex-col items-center text-center">
-                <div className="bg-primary text-primary-foreground rounded-full p-4">
+                <div className="bg-accent text-accent-foreground rounded-full p-4">
                   <value.icon className="h-8 w-8" />
                 </div>
                 <h4 className="mt-4 font-headline text-xl font-semibold">{value.title}</h4>
