@@ -29,7 +29,7 @@ export function TeamMemberCard({ member }: TeamMemberCardProps) {
             data-ai-hint={memberImage.imageHint}
             width={150}
             height={150}
-            className="rounded-full mx-auto mb-4 border-4 border-primary/10"
+            className="rounded-full mx-auto mb-4 border-4 border-primary/10 object-cover aspect-square"
           />
         )}
         <CardTitle className="font-headline text-xl">{member.name}</CardTitle>
@@ -38,7 +38,7 @@ export function TeamMemberCard({ member }: TeamMemberCardProps) {
       <CardContent className="flex-grow space-y-4">
         <p className="text-muted-foreground text-sm">{member.biography}</p>
         {member.badges && member.badges.length > 0 && (
-          <div className="flex flex-wrap gap-2 justify-center">
+          <div className="flex flex-wrap gap-2 justify-center pt-2">
             {member.badges.map((badge, index) => (
               <Badge key={index} variant="secondary">{badge}</Badge>
             ))}

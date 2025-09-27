@@ -50,7 +50,7 @@ export async function TeamSection() {
 
 
   return (
-    <section id="equipo" className="bg-background section-padding">
+    <section id="equipo" className="section-padding bg-background">
       <StructuredData data={personSchema} />
       <div className="container mx-auto">
         <div className="text-center">
@@ -95,8 +95,8 @@ export async function TeamSection() {
                   </CarouselItem>
                 ))}
               </CarouselContent>
-              <CarouselPrevious className="text-primary-foreground border-primary-foreground hover:bg-primary-foreground/20" />
-              <CarouselNext className="text-primary-foreground border-primary-foreground hover:bg-primary-foreground/20" />
+              <CarouselPrevious className="text-primary border-primary hover:bg-primary/10 -left-4 sm:-left-12" />
+              <CarouselNext className="text-primary border-primary hover:bg-primary/10 -right-4 sm:-right-12" />
             </Carousel>
           </div>
         )}
