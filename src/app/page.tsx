@@ -18,6 +18,7 @@ import { Button } from '@/components/ui/button';
 import { SERVICES_PERSONAS } from '@/lib/constants';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight, Scale, Gavel, ShieldCheck } from 'lucide-react';
+import { TeamSection } from '@/components/layout/TeamSection';
 
 const featuredServices = [
   SERVICES_PERSONAS.find(s => s.title === 'Insolvencia Persona Natural'),
@@ -131,6 +132,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <TeamSection />
 
       <section className="section-padding bg-primary text-primary-foreground">
         <div className="container mx-auto text-center">

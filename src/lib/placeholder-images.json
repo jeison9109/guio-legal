@@ -47,6 +47,36 @@
       "description": "Scales of justice in a courtroom.",
       "imageUrl": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2FsZXMlMjBqdXN0aWNlfGVufDB8fHx8MTc1ODk5MDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "scales justice"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Professional headshot of Jorge Guio.",
+      "imageUrl": "https://images.unsplash.com/photo-1658250285541-d74dbf4bddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc1ODk5MTA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male lawyer"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Professional headshot of Diego Guio.",
+      "imageUrl": "https://images.unsplash.com/photo-1658249682543-0a25a6a7ffbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc1ODk5MTA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male lawyer"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Professional headshot of a female lawyer.",
+      "imageUrl": "https://images.unsplash.com/photo-1676694047699-22a84420e566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmZW1hbGUlMjBsYXd5ZXJ8ZW58MHx8fHwxNzU4OTcxNDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female lawyer"
+    },
+    {
+      "id": "team-slider-1",
+      "description": "Candid photo of the legal team working together.",
+      "imageUrl": "https://images.unsplash.com/photo-1711993429181-19905f9b84ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVnYWwlMjB0ZWFtfGVufDB8fHx8MTc1ODk5MTY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "legal team"
+    },
+    {
+      "id": "team-slider-2",
+      "description": "The law firm's modern office space.",
+      "imageUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXclMjBvZmZpY2V8ZW58MHx8fHwxNzU4OTkwNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law office"
     }
   ]
 }
